@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2 Months With You My Achu❤️</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Lato (body) + Dancing Script (handwritten) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@400;600;700&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-hearts">
+        <span>🌸</span><span>💕</span><span>🌸</span>
+      </div>
+      <p class="loading-text">Compiling memories…</p>
+      <div class="loading-bar-wrap">
+        <div class="loading-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CANVAS: Floating hearts/stars background
+       ============================================================ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ============================================================
+       LANDING PAGE
+       ============================================================ -->
+  <section id="landing">
+    <div class="landing-inner">
+      <p class="landing-eyebrow">for you, always ✦</p>
+      <h1 class="landing-title">2 Months<br /><em>With You</em> ❤️</h1>
+      <p class="landing-subtitle">a little place for our memories</p>
+      <button id="enter-btn" class="enter-btn" onclick="enterSite()">
+        <span>enter</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <!-- Decorative petals -->
+    <div class="petal p1">✿</div>
+    <div class="petal p2">❀</div>
+    <div class="petal p3">✿</div>
+    <div class="petal p4">❀</div>
+  </section>
+
+  <!-- ============================================================
+       MAIN CONTENT (hidden until Enter is clicked)
+       ============================================================ -->
+  <main id="main-content" class="hidden">
+
+    <!-- ── SECTION 1: Our Moments (Photo Gallery) ──────────────── -->
+    <section id="moments" class="section">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2>Our Moments</h2>
+        <p class="section-sub">little polaroids of us ✦</p>
+      </div>
+
+      <div class="polaroid-grid">
+
+        <!-- =====================================================
+             PHOTOS: Replace src="..." with your image paths.
+             You can use relative paths like "photos/pic1.jpg"
+             or hosted URLs. Change the caption text too!
+             ===================================================== -->
+
+        <div class="polaroid tilt-left video-polaroid">
+          <div class="polaroid-img-wrap">
+            <video src="videos/vid1.mp4" autoplay loop muted playsinline></video>
+          </div>
+          <p class="polaroid-caption">that precious day (remember the countdown 😂) 💎</p>
+        </div>
+
+        <div class="polaroid tilt-right">
+          <div class="polaroid-img-wrap">
+            <img src="photos/pic2.jpg" alt="Memory 2" />
+          </div>
+          <p class="polaroid-caption">first time dressing upppp ✨</p>
+        </div>
+
+        <div class="polaroid tilt-left-sm">
+          <div class="polaroid-img-wrap">
+            <video src="videos/vid3.mp4" autoplay loop muted playsinline></video>
+          </div>
+          <p class="polaroid-caption"> THE BIG DAYYYYY 👰🏽‍♀️</p>
+        </div>
+
+        <div class="polaroid tilt-right">
+          <div class="polaroid-img-wrap">
+            <video src="videos/vid4.mp4" autoplay loop muted playsinline></video>
+          </div>
+          <p class="polaroid-caption"> you and me forever 💍</p>
+        </div>
+
+        <div class="polaroid tilt-left">
+          <div class="polaroid-img-wrap">
+            <img src="photos/pic5.jpg" alt="Memory 5" />
+          </div>
+          <p class="polaroid-caption">one month special (always got OJ on hand) 💕</p>
+        </div>
+
+        <div class="polaroid tilt-right-sm">
+          <div class="polaroid-img-wrap">
+            <img src="photos/pic6.jpg" alt="Memory 6" />
+          </div>
+          <p class="polaroid-caption">we gotta take more photos now 😭</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: Things I Love About You ──────────────────── -->
+    <section id="love-notes" class="section">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2>Things I Love About You</h2>
+        <p class="section-sub">the small things, mostly 💌</p>
+      </div>
+
+      <div class="notes-grid">
+
+        <!-- =====================================================
+             LOVE NOTES: Replace the text inside each .note-body
+             with your own personal compliments!
+             ===================================================== -->
+
+        <div class="note note-pink float-1">
+          <div class="note-icon">🌸</div>
+          <!-- REPLACE: your own words -->
+          <p class="note-body">The way your cheeks rise when you smile so sweetly.</p>
+        </div>
+
+        <div class="note note-cream float-2">
+          <div class="note-icon">✨</div>
+          <p class="note-body">How you laugh at your own jokes before you even finish telling them.</p>
+        </div>
+
+        <div class="note note-blush float-3">
+          <div class="note-icon">💕</div>
+          <p class="note-body">The way you make silence feel so full.</p>
+        </div>
+
+        <div class="note note-peach float-1">
+          <div class="note-icon">🍃</div>
+          <p class="note-body">The way you talk to me so sweetly</p>
+        </div>
+
+        <div class="note note-pink float-2">
+          <div class="note-icon">🎀</div>
+          <p class="note-body">Knowing whats going on in my mind before I even do.</p>
+        </div>
+
+        <div class="note note-cream float-3">
+          <div class="note-icon">🌙</div>
+          <p class="note-body">Late nights talking about everything and nothing with you.</p>
+        </div>
+
+        <div class="note note-blush float-1">
+          <div class="note-icon">🫧</div>
+          <p class="note-body">The way you care so much about me.</p>
+        </div>
+
+        <div class="note note-peach float-2">
+          <div class="note-icon">🌷</div>
+          <p class="note-body">Blowing up whatever I normally expected from relationships and giving me the world.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: Little Memories (Timeline) ───────────────── -->
+    <section id="timeline" class="section">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2>Little Memories</h2>
+        <p class="section-sub">moments I keep coming back to 🌿</p>
+      </div>
+
+      <div class="timeline">
+
+        <!-- =====================================================
+             TIMELINE EVENTS: Change the dates and descriptions!
+             ===================================================== -->
+
+        <div class="tl-item">
+          <div class="tl-dot">🌸</div>
+          <div class="tl-content">
+            <!-- REPLACE: with your actual date -->
+            <span class="tl-date">Day 1 - Meeting You - 08/12/2025</span>
+            <!-- REPLACE: with your memory -->
+            <p class="tl-desc">The very first time I saw you, I never looked back, the way you caught my eye like no one has before. .</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">☕</div>
+          <div class="tl-content">
+            <span class="tl-date"> Christmas Eve Mass - 24/12/2025</span>
+            <p class="tl-desc">Talking for like hours in front of palli felt like no time at alll.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">🌙</div>
+          <div class="tl-content">
+            <span class="tl-date">That first facetime - 11/01/2026</span>
+            <p class="tl-desc">That long late-night call where we lost track of time entirely. Worth every lost minute of sleep.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">🎉</div>
+          <div class="tl-content">
+            <span class="tl-date">The first date - 05/02/2026</span>
+            <p class="tl-desc">Waiting every day for that countdown to end and finally see your face.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">🌷</div>
+          <div class="tl-content">
+            <span class="tl-date">Asking you out - 27/03/2026</span>
+            <p class="tl-desc">A small, perfect moment that I keep replaying in my mind. Even tho it wasnt what I imagined.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">❤️</div>
+          <div class="tl-content">
+            <span class="tl-date">Two months — 27/05/2026</span>
+            <p class="tl-desc">Still can't believe I get to be yours. Here's to so many more.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: A Message For You ────────────────────────── -->
+    <section id="message" class="section">
+      <div class="section-header">
+        <span class="section-tag">04</span>
+        <h2>A Message For You</h2>
+        <p class="section-sub">from me, always 💌</p>
+      </div>
+
+      <div class="message-card">
+        <div class="message-decoration top-left">✿</div>
+        <div class="message-decoration top-right">❀</div>
+
+        <!-- =====================================================
+             MESSAGE: Replace ALL the text below with your own
+             heartfelt message. The typewriter effect will animate
+             the first paragraph; the rest fades in.
+             ===================================================== -->
+
+        <p class="message-salutation">To my darling achu,</p>
+
+        <p class="message-divider">୨ৎ A & J ୨ৎ</p>
+        <!-- This paragraph gets the typewriter effect -->
+        <p class="message-typewriter" id="typewriter-text">
+          Oh my days, my achu, how has it been like two months already? It's genuinely been the best two months ever. I love you so much, my love, and I cannot start to tell you how much you mean to me. So I decided to make this little corner of the internet because I wanted you to have somewhere to come back to, somewhere that holds all the tiny, beautiful moments that made up these two months. The laughs, the late nights, the silence, the tears and the in-between moments that no one else would even notice. But it all means so much, it means so much when it means I can spend that time with you. Time spent with you feels like home to me, like everything slows down for a little while, and nothing else matters except us. From the day we met till today, and I know until every day in the future, the spark we have between us is so unreal, the way our heart strings are intertwined, and now the beautiful dance they play with one another would be admired by crowds. It's gentle, but passionate, tantalising, but simple, mesmerising, but I feel in the moment the whole time. I hope you know the love I have for you is not just an ordinary love, it's a love that would defy possibilities, climb mountains, travel seas, cos I would go to the ends of the earth if it just meant a few more moments with you, my one. The love we have is a love that isn't just found in every relationship; it's rare since it feels so matured like it's been there since the start of time, but feels so fresh, like it just happened, and that's what I love about us. We can feel every different wave of emotion, all at once, that's what makes this relationship so perfect. Achu, I genuinely cannot imagine a day without you, from the moment I wake up to the moment I sleep, my mind revolves around you, hell, even between the wake-up and sleeps ur there. If I ever wake up during the night feeling distraught or unwell, there you are, sleeping so beautifully from a sleep I know will take a tsunami alarm to wake you up from. And that's another thing I love, learning all these little intricacies about you is so amazing, and I can't wait to experience it when we grow up (some more than others 😂). Every day I wanna be able to experience you to the fullest and everything that makes you you, some things I am still learning and some things I have found out, and this is the journey of life I have been so blessed to be a part of with you. Teh fact that you are my peace, my home, my love, my perfect chaos, my everything, in such a short time just shows our hearts were meant for each other and the fact that God has given me this gift of true love that I know many are stripped from or not given the chance to experience is something I will cherish till the end of time and be forever grateful for. There's a beautiful quote in Ruth 1:16 that says, “Where you go I will go, and where you stay I will stay.” And that couldn't be more true cos I will be with you forever, my Achu ❤️. Wherever this rollercoaster of life takes us, I will be there with you, every big milestone, every little smile, every tear shed. I wanna be the one to do it with you and by your side, and I promise I will never let it be anyone else. The love you gave to me proved theres so much brightness for this world to experience from you even when it hasnt been the kindest to you, the love you show me is so patient, kind, caring and compassionate, it makes me feel enveloped in a sort of warmth that feels so surreal that you kinda just have to sit there in the moment and appreciate it cos its something so truly special and magical. Like right now, I'm wrapped up in ur arms, have Mila by my feet and am writing this to you, and I truly would rather be nowhere else in the world doing anything, cos its so many of the things I love in one place, and I get to talk about you, which has quickly become one of my favourite pastimes. Genuinely, the way talking about you to other people has become one of my passions; my eyes light up, and I get to start listing off the countless reasons why I love you and how I could never look back after this moment. Argshsg I just love you so much, and I can't thank you enough, you truly are my motivation to get outta bed in the morning and never give up cos everything I'm working for now is not just for me, it's for us. And that means it's something worth way more, something worth trying for, something worth dying for. I cannot thank you enough for how you push me to become a better person in everything I truly do, in my actions, my thoughts, my words, my prayers, my intentions; it all means the world. You really are a miracle, more than a prayer could ever ask for. You remind me of the little kid exploring the world and experiencing all the joys of life for the first time, and that's how I feel with you, like life is now a bunch of completely new experiences since it's now with you. I really am in debt to God forever for you, and I can't wait to see how we continue to grow in these coming months and years, and finally, when you become that beautiful mother of my children, then, then only is it all complete. Happy 2 months, my beautiful love. I hope you know I made this all for you, and I wish it were more and I wish I wrote more and did more, but I hope it's enough for you cos you deserve everything that I hope I can give you one day.  
+        </p>
+
+
+        <p class="message-sign">With all the love in my heart, —</p>
+        <!-- REPLACE: your name -->
+        <p class="message-name">your kanna 🌸</p>
+
+        <div class="message-decoration bot-left">❀</div>
+        <div class="message-decoration bot-right">✿</div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ────────────────────────────────────────────────── -->
+    <footer class="site-footer">
+      <p>made with love, just for you 💕</p>
+      <!-- REPLACE: your names or initials -->
+      <p class="footer-names">always A & J ✦</p>
+
+      <!-- Hidden heart surprise -->
+      <button class="secret-heart" id="secret-heart" title="a little secret…" onclick="revealSurprise()">💗</button>
+    </footer>
+
+  </main>
+
+  <!-- ============================================================
+       SURPRISE MESSAGE OVERLAY
+       ============================================================ -->
+  <div id="surprise-overlay" class="hidden">
+    <div class="surprise-card">
+      <button class="surprise-close" onclick="closeSurprise()">✕</button>
+      <div class="surprise-glow"></div>
+      <p class="surprise-emoji">💗</p>
+      <!-- REPLACE: your surprise message here -->
+      <p class="surprise-title">A little secret…</p>
+      <p class="surprise-text">
+        If you found this, it means I probably showed you where it was. Hi. I love you. That's it. That's the surprise, but I hope its not a surprise cos I want you to know and feel that forever.
+      </p>
+      <!-- REPLACE: your name -->
+      <p class="surprise-sign">— Jorda 🌸</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       AUDIO
+       Replace the src below with your song file path.
+       Supported formats: .mp3, .ogg, .wav
+       You can also host the file on a service like Dropbox
+       (get direct link ending in ?dl=1) or Google Drive.
+       ============================================================ -->
+  <audio id="bg-music" loop preload="none">
+    <!-- REPLACE: path to your song file -->
+    <source src="music/song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Music toggle button -->
+  <button id="music-btn" class="music-btn hidden" onclick="toggleMusic()" title="Toggle music">
+    <span id="music-icon">🎵</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
